@@ -1,7 +1,7 @@
 # Forking
 You only have to do this once.    
 Fork the repository by clicking on the fork button on the repo page.    
-The forked repo will now be at https://github.com/<your_username>/improcpy.    
+The forked repo will now be at https://github.com/&lt;your_username&gt;/improcpy.    
 Clone this for working on the project.
 
 # Syncing it with the original repo
