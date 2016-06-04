@@ -54,4 +54,4 @@ For this, simply press the `New Pull Request` button on your github repo.
 
 For any queries, contact @ranveeraggarwal.
 
-[Courtesy](http://garyfallidis.github.io/how-to-contribute-to-diffusion-imaging-in-python.html#id8).
+Courtesy [Eleftherios Garyfallidis](http://garyfallidis.github.io/how-to-contribute-to-diffusion-imaging-in-python.html#id8).
